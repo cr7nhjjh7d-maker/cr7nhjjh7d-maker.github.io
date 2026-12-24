@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Open Toolbox — 29가지 무설치 웹 도구함</title>
+<meta name="description" content="설치·회원가입 없이 바로 쓰는 무료 웹 도구 29가지. 돈·절약, 자취·계약, 공부·도구, 게임·여가 — 로그인 없이 기기 안에서만 동작합니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://cr7nhjjh7d-maker.github.io/">
+<meta name="naver-site-verification" content="4fc99c2422e9466337d5ac74c462cb22d4a570bd" />
+<meta name="theme-color" content="#F3F0E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0F12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Open Toolbox">
+<meta property="og:title" content="Open Toolbox — 29가지 무설치 웹 도구함">
+<meta property="og:description" content="설치·회원가입 없이 바로 쓰는 무료 웹 도구 29가지. 로그인 없이 기기 안에서만 동작합니다.">
+<meta property="og:url" content="https://cr7nhjjh7d-maker.github.io/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Open Toolbox — 29가지 무설치 웹 도구함">
+<meta name="twitter:description" content="설치·회원가입 없이 바로 쓰는 무료 웹 도구 29가지.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230B7A5E'/%3E%3Ccircle cx='50' cy='50' r='24' fill='none' stroke='%23fff' stroke-width='12'/%3E%3C/svg%3E">
+<script data-goatcounter="https://opentoolbox.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style>:root{
+  color-scheme: light dark;
+  --f-sans: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', 'Segoe UI', system-ui, sans-serif;
+  --bg:#F3F0E9; --panel:#FFFFFF; --panel2:#FAF8F3;
+  --ink:#0F1F1C; --ink2:#2E403B; --muted:#566863;
+  --line:rgba(15,31,28,.13); --line2:rgba(15,31,28,.26);
+  --accent:#0A6E55; --accent-hi:#075441; --on-accent:#FFFFFF; --accent-soft:rgba(10,110,85,.10);
+  --shadow:0 16px 36px -26px rgba(15,31,28,.45);
+  --radius:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0A0F12; --panel:#121C21; --panel2:#0E1A1E;
+    --ink:#E9F3F0; --ink2:#C6D8D4; --muted:#93A8A4;
+    --line:rgba(255,255,255,.10); --line2:rgba(255,255,255,.24);
+    --accent:#2FE0AE; --accent-hi:#63ECC6; --on-accent:#06201C; --accent-soft:rgba(47,224,174,.12);
+    --shadow:0 20px 44px -30px rgba(0,0,0,.85);
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--f-sans); line-height:1.55; word-break:keep-all; overflow-wrap:anywhere;
+  -webkit-tap-highlight-color:rgba(0,0,0,.08);
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:960px; margin:0 auto; padding:28px 18px 44px}
+@media (min-width:720px){ .wrap{padding:44px 28px 56px} }
+
+/* ── 첫 화면 ── */
+.hero{padding:8px 2px 26px}
+.eyebrow{
+  display:inline-flex; align-items:center; gap:8px; margin:0 0 14px;
+  padding:6px 12px; border-radius:999px; border:1px solid var(--line);
+  background:var(--accent-soft); color:var(--accent);
+  font-size:.78rem; font-weight:700; letter-spacing:.04em;
+}
+.eyebrow .dot{width:8px; height:8px; border-radius:50%; background:var(--accent); flex:none}
+h1{
+  margin:0 0 14px; font-size:clamp(1.72rem, 6vw, 2.7rem); line-height:1.18;
+  letter-spacing:-.025em; font-weight:800;
+}
+h1 .brand{display:block; color:var(--accent)}
+h1 .sep{display:none}
+h1 .sub{display:block}
+.lede{margin:0 0 22px; max-width:40rem; color:var(--ink2); font-size:1rem}
+@media (min-width:720px){ .lede{font-size:1.08rem} }
+.actions{display:flex; flex-wrap:wrap; align-items:center; gap:12px}
+.cta, .ghost{
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  min-height:52px; padding:0 24px; border-radius:999px;
+  font-weight:800; font-size:1.05rem; text-decoration:none;
+  touch-action:manipulation; user-select:none;
+  transition:background-color .15s ease, border-color .15s ease, transform .15s ease;
+}
+.cta{background:var(--accent); color:var(--on-accent); border:1px solid var(--accent); flex:1 1 100%}
+@media (min-width:480px){ .cta{flex:0 0 auto; min-width:220px} }
+.ghost{
+  min-height:48px; padding:0 20px; font-size:.95rem; font-weight:700;
+  background:transparent; color:var(--ink); border:1px solid var(--line2);
+}
+.cta:active, .ghost:active{transform:scale(.98)}
+@media (hover:hover){
+  .cta:hover{background:var(--accent-hi); border-color:var(--accent-hi)}
+  .ghost:hover{border-color:var(--accent); color:var(--accent)}
+}
+a:focus-visible{outline:3px solid var(--accent); outline-offset:2px; border-radius:12px}
+
+/* ── 분야별 카드 ── */
+.cat{
+  margin:0 0 16px; padding:18px 16px 16px;
+  background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+@media (min-width:720px){ .cat{padding:22px 22px 20px} }
+.cat-head{display:flex; align-items:center; flex-wrap:wrap; gap:4px 10px; margin:0 0 14px}
+.cat-head h2{margin:0; font-size:1.15rem; line-height:1.3; letter-spacing:-.01em; font-weight:800}
+.cat-head .ce{margin-right:6px}
+.cat-head .cen{color:var(--muted); font-size:.82rem; font-weight:600}
+.cat-head .count{
+  margin-left:auto; padding:3px 10px; border-radius:999px;
+  background:var(--accent-soft); color:var(--accent);
+  font-size:.8rem; font-weight:800; white-space:nowrap;
+}
+.tools{list-style:none; margin:0; padding:0; display:grid; gap:8px; grid-template-columns:1fr}
+@media (min-width:640px){ .tools{grid-template-columns:1fr 1fr; gap:10px} }
+.tools a{
+  display:flex; align-items:center; gap:12px;
+  min-height:56px; padding:10px 14px; border-radius:14px;
+  background:var(--panel2); border:1px solid var(--line); text-decoration:none;
+  touch-action:manipulation;
+  transition:border-color .15s ease, background-color .15s ease;
+}
+.tools .te{flex:none; width:1.9rem; text-align:center; font-size:1.3rem; line-height:1}
+.tools .tt{display:flex; flex-direction:column; gap:2px; min-width:0}
+.tools strong{font-size:.98rem; line-height:1.35; font-weight:800; letter-spacing:-.01em}
+.tools small{font-size:.8rem; line-height:1.4; color:var(--muted)}
+.tools a:active{background:var(--accent-soft)}
+@media (hover:hover){
+  .tools a:hover{border-color:var(--accent)}
+  .tools a:hover strong{color:var(--accent)}
+}
+
+/* ── 안내 · 꼬리말 ── */
+footer{
+  margin-top:26px; padding:18px 2px 0; border-top:1px solid var(--line);
+  color:var(--muted); font-size:.82rem; line-height:1.65;
+}
+footer p{margin:0 0 6px}
+footer .foot-brand{color:var(--ink2); font-weight:800; font-size:.9rem}
+footer a{color:var(--accent); font-weight:700; text-decoration:none; display:inline-block; padding:10px 0; min-height:44px}
+@media (hover:hover){ footer a:hover{text-decoration:underline} }
+.sr{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Open Toolbox · No-install Web Toolbox</p>
+  <h1><span class="brand">Open Toolbox</span> <span class="sep">—</span> <span class="sub">29가지 무설치 웹 도구함</span></h1>
+  <p class="lede">설치도 회원가입도 없이 바로 쓰는 무료 웹 도구 29가지. 검색하고, 상황별 묶음으로 모아 보고, 모든 기록은 이 기기(브라우저) 안에만 저장됩니다.</p>
+  <div class="actions">
+    <a class="cta" href="https://cr7nhjjh7d-maker.github.io/public-hub/">허브 열기 <span aria-hidden="true">→</span></a>
+    <a class="ghost" href="#all">도구 전체 목록</a>
+  </div>
+</header>
+
+<main id="all" aria-label="도구 29가지 전체 목록">
+  <section class="cat" id="money" aria-labelledby="cat-money">
+    <div class="cat-head">
+      <h2 id="cat-money"><span class="ce" aria-hidden="true">💰</span>돈·절약</h2>
+      <span class="cen" lang="en">Money &amp; Savings</span>
+      <span class="count">11개</span>
+    </div>
+    <ul class="tools">
+        <li><a href="https://cr7nhjjh7d-maker.github.io/youth-benefit-checker/"><span class="te" aria-hidden="true">🧭</span><span class="tt"><strong>2027 청년 지원금 체커</strong><small>12개 제도 중복 충돌 · 손해 없는 신청 순서 · 수령 총액</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/tax-refund-checker/"><span class="te" aria-hidden="true">🧾</span><span class="tt"><strong>3.3% 환급·연말정산 놓친 돈 1분 체커</strong><small>3.3% 원천징수·청년 감면·월세 공제·장려금 — 놓친 환급 1분 점검</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/medical-refund-checker/"><span class="te" aria-hidden="true">🏥</span><span class="tt"><strong>놓친 병원비·환급 1분 체커</strong><small>실손·본인부담상한제·재난의료·국가검진 — 3년치 놓친 환급 찾기</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/parttime-pay-checker/"><span class="te" aria-hidden="true">💰</span><span class="tt"><strong>알바 주휴수당·4대보험 계산기</strong><small>주휴수당 자격 · 3.3% vs 4대보험 실수령 · 최저임금 경고</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/insurance-hike-guard/"><span class="te" aria-hidden="true">🛟</span><span class="tt"><strong>실손·자동차보험 인상 방어 체커</strong><small>실손 2027 인상률 · 비급여 할증 · 5세대 전환 손익분기 · 자동차 할인</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/onnuri-localpay-calc/"><span class="te" aria-hidden="true">💳</span><span class="tt"><strong>온누리·지역화폐 절약 계산기</strong><small>온누리 2027 개편 10·8·7% · 지역사랑상품권 · 카드 조합별 월·연 절약</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/sub-leak-detector/"><span class="te" aria-hidden="true">💸</span><span class="tt"><strong>구독 누수 탐지기</strong><small>새는 구독 진단 · 해지 체크 · 1년 절약 시뮬레이터</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/impulse-breaker/"><span class="te" aria-hidden="true">🧠</span><span class="tt"><strong>충동구매·야식 60초 브레이커</strong><small>결제 직전 60초 호흡 타이머 · 절약액 누적 · 기회비용 계산</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/meal-decision-calc/"><span class="te" aria-hidden="true">🍽️</span><span class="tt"><strong>배달 vs 집밥 결정기</strong><small>배달비·시간값까지 넣은 한 끼 실제 비용 · 10초 메뉴 추천</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/used-trade-guard/"><span class="te" aria-hidden="true">📦</span><span class="tt"><strong>중고거래 30초 감별기</strong><small>사기 신호 12패턴 · 시세 편차 · 안전결제 수수료 · 직거래 체크리스트</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/portfolio-master/"><span class="te" aria-hidden="true">📁</span><span class="tt"><strong>포트폴리오 마스터</strong><small>회사별 서류 5종 자동 변환 · 자산 비중 리밸런싱</small></span></a></li>
+    </ul>
+  </section>
+  <section class="cat" id="home" aria-labelledby="cat-home">
+    <div class="cat-head">
+      <h2 id="cat-home"><span class="ce" aria-hidden="true">🏠</span>자취·계약</h2>
+      <span class="cen" lang="en">Home &amp; Contracts</span>
+      <span class="count">5개</span>
+    </div>
+    <ul class="tools">
+        <li><a href="https://cr7nhjjh7d-maker.github.io/lease-trap-checker/"><span class="te" aria-hidden="true">🏠</span><span class="tt"><strong>전세·월세 계약 함정 체커</strong><small>1분 보증금 위험 진단 · 단계별 함정 체커 · 필수 특약 10종</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/moveout-deposit-guard/"><span class="te" aria-hidden="true">🔑</span><span class="tt"><strong>퇴실 정산·원상복구 방어 계산기</strong><small>통상 마모·감가상각 적정 부담액 · 장기수선충당금 · 지연이자 · 내용증명 초안</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/utility-bill-checker/"><span class="te" aria-hidden="true">💡</span><span class="tt"><strong>자취 공과금·관리비 이상 징후 계산기</strong><small>전기·가스·수도·난방·관리비 판정 · 누진제 다음 구간 · 에너지캐시백</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/notification-organizer/"><span class="te" aria-hidden="true">🔔</span><span class="tt"><strong>알림 정리함</strong><small>알림 붙여넣기 → 오늘 할 일 · 금액·D-day·운송장 추출</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/sleep-cycle-calc/"><span class="te" aria-hidden="true">🛌</span><span class="tt"><strong>수면 골든타임 · 카페인 컷오프</strong><small>90분 수면 사이클 기상 시각 · 음료별 카페인 컷오프 계산</small></span></a></li>
+    </ul>
+  </section>
+  <section class="cat" id="study" aria-labelledby="cat-study">
+    <div class="cat-head">
+      <h2 id="cat-study"><span class="ce" aria-hidden="true">📚</span>공부·도구</h2>
+      <span class="cen" lang="en">Study &amp; Tools</span>
+      <span class="count">8개</span>
+    </div>
+    <ul class="tools">
+        <li><a href="https://cr7nhjjh7d-maker.github.io/electrician-cbt-2027/"><span class="te" aria-hidden="true">⚡</span><span class="tt"><strong>자격증 공부</strong><small>전기기능사 91문제 · 모의고사 · 오답노트 · 학원 찾기</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/personal-word-dictionary/"><span class="te" aria-hidden="true">📖</span><span class="tt"><strong>나만의 단어 사전</strong><small>검색하면 자동 기록 · 플래시카드·4지선다 복습 · 4개국어</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/char-counter/"><span class="te" aria-hidden="true">✍️</span><span class="tt"><strong>글 — 글자수·맞춤법·자소서</strong><small>글자수·바이트 실시간 계산 · 자소서 5문항 · 1탭 맞춤법 교정</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/webapp-safety-scanner/"><span class="te" aria-hidden="true">🛡️</span><span class="tt"><strong>웹앱 안전·출시 검수기</strong><small>보안·개인정보 29규칙 감별 + 출시 전 37규칙 185점 검수 올인원</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/universal-data-hub/"><span class="te" aria-hidden="true">🧩</span><span class="tt"><strong>데이터 허브</strong><small>JSON·CSV·표·메모 통합 · 자동 감지·중복 병합·변환</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/info-organizer/"><span class="te" aria-hidden="true">🗂️</span><span class="tt"><strong>정보 압축 클리퍼</strong><small>긴 공고 3줄 압축 · A vs B 비교 · 3초 클리퍼</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/custom-program-finder/"><span class="te" aria-hidden="true">🎯</span><span class="tt"><strong>픽핏 — 맞춤 프로그램 TOP 3</strong><small>고민 한 줄 → 니즈 6축 분석 · TOP 3 추천 이유·비교표</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/spoiler-guard-ext/"><span class="te" aria-hidden="true">🙈</span><span class="tt"><strong>스포일러 가드 · 세탁기</strong><small>유튜브·웹 스포일러 자동 차단 + 붙여넣은 글 스포 세탁·공유 올인원</small></span></a></li>
+    </ul>
+  </section>
+  <section class="cat" id="game" aria-labelledby="cat-game">
+    <div class="cat-head">
+      <h2 id="cat-game"><span class="ce" aria-hidden="true">🎮</span>게임·여가</h2>
+      <span class="cen" lang="en">Games &amp; Leisure</span>
+      <span class="count">5개</span>
+    </div>
+    <ul class="tools">
+        <li><a href="https://cr7nhjjh7d-maker.github.io/multi-game-planner/"><span class="te" aria-hidden="true">⚔️</span><span class="tt"><strong>게임 마스터</strong><small>원신 · 스타레일 · 명조 · ZZZ 육성 재료·성유물·리딤</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/board-games/"><span class="te" aria-hidden="true">🎲</span><span class="tt"><strong>보드게임 한 판</strong><small>온라인 1:1 대전 · 장기 · 오목 · 바둑 · 체스 · 0블록</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/crownfall/"><span class="te" aria-hidden="true">🎮</span><span class="tt"><strong>창작 게임 3종 (크라운폴·스택오목·시프트링크)</strong><small>3종 1탭 플레이 · AI 3단계 · 2인 대전 · 4개국어 · 패배 복기</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/cosmos-planner/"><span class="te" aria-hidden="true">🌌</span><span class="tt"><strong>하늘·바다·우주 플래너</strong><small>오늘 밤 달·별자리 · 일출·물때 · 행성 나이·우주 스케일 · 사진 스탬프</small></span></a></li>
+        <li><a href="https://cr7nhjjh7d-maker.github.io/world-taxfree-calc/"><span class="te" aria-hidden="true">✈️</span><span class="tt"><strong>세계 면세 계산기</strong><small>실시간 환율 · 9개국 규정 · 영수증 장바구니</small></span></a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p class="foot-brand">Open Toolbox — 29가지 무설치 웹 도구함</p>
+  <p>회원가입·로그인 없음 · 개인정보 수집 없음 · 입력한 내용은 기기(브라우저) 안에만 저장됩니다.<br>방문 통계는 쿠키·개인 식별 없이 페이지 열람 수만 세는 GoatCounter로 집계합니다.</p>
+  <p><a href="https://cr7nhjjh7d-maker.github.io/public-hub/">공개 허브 열기 →</a> &nbsp;·&nbsp; 기준일 2026-12-24</p>
+</footer>
+</div>
+</body>
+</html>
